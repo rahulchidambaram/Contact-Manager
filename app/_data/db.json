@@ -1,0 +1,42 @@
+{
+  "contacts": [
+    {
+      "name": "John Dow",
+      "email": "johnDow@example.com",
+      "userId": "1",
+      "id": "1"
+    },
+    {
+      "name": "ABC",
+      "email": "abc@test.com",
+      "userId": "1",
+      "id": "mR1r8jh"
+    },
+    {
+      "name": "Dhoni",
+      "email": "Dhoni@7.com",
+      "userId": "2",
+      "id": "1VJAZ8l"
+    },
+    {
+      "name": "Newton",
+      "email": "newton@law.com",
+      "userId": "1",
+      "id": "8qWy2oq"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "user1",
+      "email": "user1@example.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "user2",
+      "email": "user2@example.com",
+      "password": "123456"
+    }
+  ]
+}
